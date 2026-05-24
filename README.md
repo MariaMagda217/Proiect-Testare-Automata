@@ -1,7 +1,8 @@
 # <PROIECT TESTARE AUTOMATA>
 
-**Autor:** _<Maria Magdalena Boboc>_
-**Data:** _<25-05-2026>_
+**Autor:** Maria Magdalena Boboc
+
+**Data:** 25-05-2026
 
 ---
 
