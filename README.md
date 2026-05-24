@@ -47,8 +47,6 @@ src/test/resources/
 docs/
 ├── test-cases.md
 └── bug-reports.md
-
-reports/   (generat la rulare: HTML + screenshot-uri)
 ```
 
 ---
