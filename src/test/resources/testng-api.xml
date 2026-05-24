@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PracticeSoftwareTesting-API-Suite">
+
+    <listeners>
+        <listener class-name="proiect.reporting.ExtentTestListener"/>
+    </listeners>
+
+    <test name="API-Tests">
+        <classes>
+            <class name="proiect.tests.api.AuthApiTests"/>
+            <class name="proiect.tests.api.ProductsApiTests"/>
+            <class name="proiect.tests.api.CategoriesApiTests"/>
+            <class name="proiect.tests.api.TokenUsageApiTests"/>
+        </classes>
+    </test>
+</suite>
