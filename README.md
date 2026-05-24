@@ -62,5 +62,5 @@ search, sort, API GET, POST, PUT, DELETE + Bearer Token flow, response time.
 
 ## Documentatie
 
-- `APITesting/docs/test-cases.md` — toate cele 40 de cazuri si mapping-ul la cod.
+- `APITesting/docs/test-cases.md` — toate cele 40 de cazuri.
 - `APITesting/docs/bug-reports.md` — defectele observate la rulare.
