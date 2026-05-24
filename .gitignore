@@ -38,6 +38,5 @@ build/
 .DS_Store
 
 ### Test reports ###
-reports/
 test-output/
 *.log
